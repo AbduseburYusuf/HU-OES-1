@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dashboard - HU Online Exam System</title>
+  <link rel="stylesheet" href="dashboard.css" />
+</head>
+<body>
+ <h1>Select Stream, Exam Type and Course</h1>
+
+  <form action="exams.html">
+    <label for="stream">Stream</label>
+    <select name="stream" id="stream" required>
+      <option value="">-- Select stream --</option>
+      <option value="Natural">Natural</option>
+      <option value="social">social</option>
+    </select><br><br>
+  </form>
+  
+
+  <form action="exam.html" method="post">
+    
+
+    <label for="course">Course:</label>
+    
+    <select id="course" name="course" required>
+      <option value="">--Select Course--</option>
+      <option value="maths">1. Maths</option>
+      <option value="physics">2. Physics</option>
+      <option value="logic">3. Logic</option>
+      <option value="psychology">4. Psychology</option>
+      <option value="english">5. English</option>
+      <option value="geography">6. Geography</option>
+    </select><br><br>
+
+    <label for="examType">Exam Type:</label>
+    
+    <select id="examType" name="examType" required>
+      <option value="">--Select Exam Type--</option>
+      <option value="midterm">Midterm Exam</option>
+      <option value="final">Final Exam</option>
+      <option value="quiz">Quiz</option>
+    </select>
+    <br><br><br><br>
+
+    <div style="text-align: center">
+    <button type="submit" class="butt">Start Exam</button>
+    </div>
+  
+  </form>
+</body>
+</html>

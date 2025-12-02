@@ -1,0 +1,13 @@
+body{
+    margin: 10px;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    padding: 20px;
+}
+h1 {
+    color: #472323;
+    font-size: 24px;
+    margin-bottom: 50px;
+    font-family: 'karina';
+    font-weight: bold;
+}

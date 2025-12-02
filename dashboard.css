@@ -1,0 +1,56 @@
+body{
+    text-align: center;
+    font-family: 'karina';
+    background-color: #7fd2c2;
+    border: 1px solid #3a0202;
+    border-radius: 20px;
+    padding: 50px;
+    margin: 80px;
+    margin-top: 80px;
+    margin-bottom: 60px;
+}
+h1 {
+    color: #3a0202;
+    font-size: 20px;
+    margin-bottom: 60px;
+    font-family: 'karina';
+    font-style: italic;
+}
+select {
+    font-size: 15px;
+    padding: 5px;
+    margin: 1px;
+    border-radius: 5px;
+    border: 1px solid #220202;
+
+}
+button {
+    font-size: 16px;
+    padding: 20px 22px;
+    margin-top: 20px;
+    border-radius: 25px;
+    background-color: #d3fcce;
+}
+option {
+    font-size: 15px;
+    padding: 5px;
+    border-radius: 25px;
+    border: 11px solid #e42121;
+    background-color: rgb(185, 136, 72);
+}
+
+div {
+    margin-bottom: 5px;
+}
+label {
+    font-size: 18px;
+    margin-right: 10px;
+}
+   
+.butt {
+    background-color: rgb(56, 93, 206);
+    border: #b1d2cc;
+}
+.butt :active {
+    color: rgb(15, 15, 94);
+}
